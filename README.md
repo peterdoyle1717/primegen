@@ -46,7 +46,7 @@ The emphasis is on a transparent, hackable enumeration pipeline rather than a po
 - GNU parallel
 - python3
 - gzip
-- sort
+- sort and split with support for `split -n l/N`
 
 ## Main targets
 
@@ -120,7 +120,7 @@ It does not claim, in the README alone:
 
 ## Acknowledgements / context
 
-The seed side of the pipeline uses `buckygen` and fullerene-dual generation ideas associated with Brinkmann, Goedgebeur, and McKay. The canonical naming side uses CLERS-style traversal coding in the Edgebreaker tradition.
+The pipeline uses `buckygen` by Gunnar Brinkmann, Jan Goedgebeur, and Brendan D. McKay. See *The Generation of Fullerenes*, DOI [10.1021/ci3003107](https://doi.org/10.1021/ci3003107). The canonical naming side uses CLERS-style traversal coding in the Edgebreaker tradition.
 
 This repository is a project tool: small, direct, and intended to be read.
 
@@ -130,4 +130,4 @@ The code and documentation in this repository were drafted primarily with Claude
 
 ## License
 
-MIT. See `LICENSE`.
+primegen is distributed under the [MIT license](LICENSE). The bundled buckygen source, including its splay-tree code, is distributed under the [GNU General Public License, version 3 or later](COPYING.buckygen).

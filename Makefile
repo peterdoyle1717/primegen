@@ -48,7 +48,7 @@ bin:
 	mkdir -p bin
 
 $(BUCKYGEN): src/buckygen.c src/splay.c | bin
-	cc -O3 -w -o $@ $<
+	$(CC) -std=gnu17 -O3 -w -o $@ $<
 
 $(CLERS_NAME): src/clers_name.c | bin
 	cc -O3 -o $@ $<

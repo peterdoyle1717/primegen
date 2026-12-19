@@ -1,0 +1,17 @@
+{
+  "title": "primegen",
+  "version": "0.1.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "gpl-3.0-or-later",
+  "creators": [
+    {
+      "name": "Doyle, Peter G.",
+      "orcid": "0000-0002-1279-6523"
+    }
+  ],
+  "description": "<p>primegen generates prime triangulations of the sphere with vertex degree at most six. It grows triangulations by edge insertion from fullerene-dual seeds and uses canonical CLERS names to identify duplicates.</p><p>The primegen code is MIT licensed. The bundled buckygen source is GPL-3.0-or-later.</p>",
+  "references": [
+    "Gunnar Brinkmann, Jan Goedgebeur, and Brendan D. McKay. The Generation of Fullerenes. Journal of Chemical Information and Modeling 52 (2012), 2910–2918. DOI 10.1021/ci3003107."
+  ]
+}
